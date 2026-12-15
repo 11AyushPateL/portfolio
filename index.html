@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayush Patel — SOC · DFIR · GRC · Incident Response</title>
+<meta name="description" content="Ayush Patel — M.Sc. Digital Forensics & Information Security. SOC detection engineering, DFIR tooling and GRC automation projects with evidence on GitHub.">
+<meta name="color-scheme" content="dark">
+<style>
+  :root{
+    --bg:#0d1117; --panel:#161b22; --border:#30363d; --text:#e6edf3;
+    --muted:#8b949e; --accent:#58a6ff; --accent2:#79c0ff; --ok:#3fb950;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+  body{margin:0;background:var(--bg);color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    line-height:1.6;font-size:16px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover,a:focus-visible{text-decoration:underline}
+  .wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+  header.site{position:sticky;top:0;background:rgba(13,17,23,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--border);z-index:10}
+  nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap}
+  .brand{font-weight:700;color:var(--text);font-size:15px}
+  .brand:hover{text-decoration:none}
+  nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav ul a{color:var(--muted);font-size:14px}
+  nav ul a:hover{color:var(--accent2);text-decoration:none}
+  .hero{padding:72px 0 48px;border-bottom:1px solid var(--border);
+    background:linear-gradient(180deg,#0d1117 0%,#10161f 100%)}
+  .eyebrow{color:var(--accent);font-weight:600;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
+  h1{font-size:clamp(34px,6vw,56px);line-height:1.08;margin:0 0 14px}
+  .roles{color:var(--accent2);font-size:clamp(17px,2.6vw,22px);font-weight:600;margin:0 0 18px}
+  .lede{color:var(--muted);max-width:760px;margin:0 0 28px;font-size:17px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:11px 20px;border-radius:8px;border:1px solid var(--border);
+    font-weight:600;font-size:15px}
+  .btn:hover{text-decoration:none}
+  .btn-primary{background:var(--accent);border-color:var(--accent);color:#0d1117}
+  .btn-primary:hover{background:var(--accent2)}
+  .btn-ghost{color:var(--text);background:transparent}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent2)}
+  .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:38px 0 0}
+  .fact{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:16px 18px}
+  .fact b{display:block;font-size:22px;color:var(--text)}
+  .fact span{color:var(--muted);font-size:13px}
+  section{padding:52px 0;border-bottom:1px solid var(--border)}
+  h2{font-size:28px;margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 26px;max-width:720px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:22px;
+    display:flex;flex-direction:column;gap:10px}
+  .card:hover{border-color:var(--accent)}
+  .card h3{margin:0;font-size:18px}
+  .card h3 a{color:var(--text)}
+  .card h3 a:hover{color:var(--accent2);text-decoration:none}
+  .card p{color:var(--muted);margin:0;font-size:15px;flex:1}
+  .tags{display:flex;gap:8px;flex-wrap:wrap}
+  .tag{font-size:12px;font-weight:600;color:var(--accent2);border:1px solid var(--border);
+    border-radius:999px;padding:2px 10px;background:var(--bg)}
+  table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+  th,td{text-align:left;padding:14px 18px;vertical-align:top;font-size:15px}
+  th{background:#1c2129;color:var(--text);width:230px}
+  td{color:var(--muted);border-top:1px solid var(--border)}
+  th:first-child{border-top:none}
+  .timeline{border-left:2px solid var(--border);margin-left:8px;padding-left:26px;display:grid;gap:28px}
+  .item{position:relative}
+  .item::before{content:"";position:absolute;left:-33px;top:8px;width:12px;height:12px;border-radius:50%;
+    background:var(--accent);border:2px solid var(--bg)}
+  .item h3{margin:0 0 2px;font-size:17px}
+  .when{color:var(--accent);font-size:13px;font-weight:600;margin:0 0 6px}
+  .item p{color:var(--muted);margin:0;font-size:15px;max-width:720px}
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .skills .card p{font-size:14px}
+  footer{padding:36px 0 48px;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between}
+  :focus-visible{outline:2px solid var(--accent2);outline-offset:2px}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <nav aria-label="Primary">
+      <a class="brand" href="#top">Ayush Patel</a>
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#strengths">Strengths</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Security · Forensics · Detection</p>
+      <h1>Ayush Patel</h1>
+      <p class="roles">SOC &nbsp;·&nbsp; DFIR &nbsp;·&nbsp; GRC &nbsp;·&nbsp; Incident Response</p>
+      <p class="lede">M.Sc. Digital Forensics &amp; Information Security (coursework complete,
+        degree awaited). I build small, tested, well-documented security tools — log-anomaly
+        detection for SOC triage, filesystem-timeline forensics, and ISO 27001 control-coverage
+        tracking — and I state each tool&rsquo;s limitations in writing. Evidence over claims.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://github.com/11AyushPateL">GitHub</a>
+        <a class="btn btn-ghost" href="#projects">See the work</a>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>Jan 2027</b><span>Available for opportunities from</span></div>
+        <div class="fact"><b>2nd place</b><span>INFUSE 2025 — Forensic Science track (SnipSync)</span></div>
+        <div class="fact"><b>3 internships</b><span>Heymen&rsquo;s (web/testing) · IIT Indore research data (2023, 2024)</span></div>
+        <div class="fact"><b>Python-first</b><span>Standard-library tools, tested &amp; CI-gated</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Featured projects</h2>
+      <p class="sub">Public repositories a reviewer can run today. Each ships tests, CI and an
+        honest limitations section.</p>
+      <div class="grid">
+        <article class="card">
+          <h3><a href="https://github.com/11AyushPateL/soc-windows-logon-anomaly-detector">Windows Logon Anomaly Detector</a></h3>
+          <p>SOC triage for Windows Security logs: brute force, credential compromise, lateral
+            movement and service-account misuse, with MITRE ATT&amp;CK mapping and evidence-trail reports.</p>
+          <div class="tags"><span class="tag">SOC</span><span class="tag">Detection engineering</span><span class="tag">MITRE ATT&amp;CK</span></div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/11AyushPateL/dfir-mft-timeline-builder">DFIR $MFT Timeline Builder</a></h3>
+          <p>Ranked, de-duplicated filesystem timeline from $MFT, USN journal and LNK exports.
+            Every indicator is an explainable one-sentence claim an analyst can defend.</p>
+          <div class="tags"><span class="tag">DFIR</span><span class="tag">Digital forensics</span><span class="tag">Timeline analysis</span></div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/11AyushPateL/grc-control-evidence-tracker">GRC Control Evidence Tracker</a></h3>
+          <p>Assesses an evidence register against all 93 ISO/IEC 27001:2022 Annex A controls and
+            produces an auditor matrix plus a prioritised gap register, flagging stale evidence.</p>
+          <div class="tags"><span class="tag">GRC</span><span class="tag">ISO 27001</span><span class="tag">Audit</span></div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/11AyushPateL/CDR">CDR Forensic Dashboard</a></h3>
+          <p>Privacy-first call-detail-record analysis: cell-tower mapping, movement reconstruction,
+            automated findings and hash-verified evidence export. All processing is local.</p>
+          <div class="tags"><span class="tag">DFIR</span><span class="tag">Telecom forensics</span><span class="tag">Streamlit</span></div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/11AyushPateL/Windows-Process-Monitoring">Windows Process Monitoring</a></h3>
+          <p>Tracks running processes and resource usage to surface suspicious activity for system
+            administration and digital-forensic triage.</p>
+          <div class="tags"><span class="tag">DFIR</span><span class="tag">Windows</span><span class="tag">Triage</span></div>
+        </article>
+        <article class="card">
+          <h3><a href="https://github.com/11AyushPateL">More on GitHub</a></h3>
+          <p>Sanskrit speech-recognition dataset &amp; training pipeline, ESP32 wireless monitoring
+            and alert prototypes, and a LAN file-sharing project — see the full repository list.</p>
+          <div class="tags"><span class="tag">Embedded</span><span class="tag">Networking</span><span class="tag">ML</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="strengths">
+    <div class="wrap">
+      <h2>Core strengths</h2>
+      <p class="sub">Mapped to the roles above — each row points at verifiable work.</p>
+      <table>
+        <tr><th scope="row">SOC / detection engineering</th><td>Windows logon anomaly detection with MITRE ATT&amp;CK mapping, severity reports and evidence trails.</td></tr>
+        <tr><th scope="row">DFIR</th><td>Filesystem timelines, CDR/telecom forensics and process triage — ranking what deserves an analyst&rsquo;s attention, with the reasoning attached.</td></tr>
+        <tr><th scope="row">GRC</th><td>ISO/IEC 27001:2022 Annex A coverage tracker: evidence matrix, gap register and freshness checks. Indicative NIST CSF mapping, labelled as such.</td></tr>
+        <tr><th scope="row">Engineering discipline</th><td>Pure-Python standard-library tools, test suites and CI, automation-friendly exit codes, and limitations documented in every README.</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience &amp; education</h2>
+      <p class="sub">Timeline from my résumé.</p>
+      <div class="timeline">
+        <div class="item">
+          <h3>M.Sc. Digital Forensics &amp; Information Security — JAIN (Deemed-to-be University), Bengaluru</h3>
+          <p class="when">Jul 2025 – Jul 2027 · coursework complete, exams &amp; degree awaited</p>
+          <p>Forensic investigation and information-security engineering, with project work concentrated in detection and DFIR tooling.</p>
+        </div>
+        <div class="item">
+          <h3>Internship — Web Development &amp; Software Testing, Heymen&rsquo;s</h3>
+          <p class="when">6 months</p>
+          <p>Web application features, manual testing and feature validation, defect identification and debugging support.</p>
+        </div>
+        <div class="item">
+          <h3>Research data internships — IIT Indore</h3>
+          <p class="when">Jun – Aug 2023 · Jun – Aug 2024</p>
+          <p>Data collection/extraction for low-resource Indic-language research: structured datasets, cleaning, formatting and verification for language-model development.</p>
+        </div>
+        <div class="item">
+          <h3>B.Sc. Forensic Science (Forensic &amp; Digital Investigation) — Medi-Caps University, Indore</h3>
+          <p class="when">Aug 2022 – Jun 2025</p>
+          <p>Founding and core member of the university Forensic Club. SnipSync team placed 2nd at INFUSE 2025 in the Forensic Science track.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <p class="sub">Networking foundations from coursework and training; security engineering evidenced by the projects above.</p>
+      <div class="skills">
+        <div class="card"><h3>Networking</h3><p>TCP/IP &amp; OSI models, LAN/WAN, routing &amp; switching, VLANs, subnetting, DNS, DHCP, NAT, ACLs, firewalls — Cisco Packet Tracer, Wireshark.</p></div>
+        <div class="card"><h3>Security engineering</h3><p>Detection logic for Windows Security logs, MITRE ATT&amp;CK mapping, DFIR evidence handling, ISO 27001 control coverage, framework mapping (NIST CSF), report generation.</p></div>
+        <div class="card"><h3>Development</h3><p>Python (standard-library-first), tested and CI-gated; JavaScript/Express; Streamlit dashboards; ESP32 embedded prototypes; Windows &amp; Linux systems.</p></div>
+        <div class="card"><h3>Courses completed</h3><p>Cisco Networking Academy (Introduction to Cybersecurity, Packet Tracer, IoT), Great Learning (Network Security, Firewall, Linux, Encryption Basics), GUVI HCL (Advanced Python, Information Security), Microsoft/LinkedIn Learning (System Administration Essentials), IIIT Allahabad &amp; Cardiff University workshops.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="sub">Available for opportunities from January 2027. The fastest way to evaluate the work is the GitHub profile — every claim above links to a runnable repository.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:1ayush.patel1@gmail.com">Email me</a>
+        <a class="btn btn-ghost" href="https://github.com/11AyushPateL">github.com/11AyushPateL</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Ayush Patel · Built as a static page — no trackers, no external assets.</span>
+    <span><a href="https://github.com/11AyushPateL/portfolio">Source on GitHub</a></span>
+  </div>
+</footer>
+</body>
+</html>
