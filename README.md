@@ -6,8 +6,8 @@ engineering, DFIR tooling, GRC automation and incident response projects.
 Built as a static site with no build step, no external assets and no trackers:
 `index.html`, `styles.css`, `app.js` and `assets/og.png`.
 
+- Live site (Vercel): https://11ayushpatel.vercel.app
 - GitHub Pages: https://11ayushpatel.github.io/portfolio/
-- Vercel: see the Vercel project URL after deploy (see below)
 
 ## Local preview
 
